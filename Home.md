@@ -1,1 +1,3 @@
 Welcome to the machines_agrioles_locales wiki!
+
+L’évolution du monde commercial impose une trés bonne manière de montrer sa marchandise pour qu’elle soit accessible à des  clients potentiels. Constatant ce fait, j’ai pensé immédiatement à la réalisation d’un site web standardisé. Ce site permettra à l’entreprise TOUBA CONSTRUCTION METALLIQUE, spécialisée à la fabrication et la vente des machines agricoles de toute genre mais aussi des machine de transformations céréales, de bien vouloir exposer ses produits.
