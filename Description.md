@@ -1,1 +1,1 @@
-swot
+![Le Diagramme de swot](https://www.facebook.com/photo.php?fbid=1991956437560707&set=a.103475413075495&type=3&eid=ARARbSAj_9-V-yCUDOqQUI833sZWwQWwAfZJ87lbCz69HxQR2wMxIOzkipOIve5mIV-WkorpAG-gURBu)swot
