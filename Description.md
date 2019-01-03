@@ -1,1 +1,1 @@
-Diagramme de Swot
+![](https://github.com/khadimniass/machines_agrioles_locales/blob/master/SWOT.PNG)Diagramme de Swot
