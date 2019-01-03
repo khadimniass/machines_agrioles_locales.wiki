@@ -1,1 +1,1 @@
-cas d'utilisation
+Le Diagramme de SWOT
