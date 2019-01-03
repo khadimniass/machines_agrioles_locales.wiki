@@ -1,1 +1,1 @@
-etape1:
+![Diagramme de SWOT](https://scontent.fdkr1-1.fna.fbcdn.net/v/t1.0-9/49914780_1991941107562240_4929187859421724672_n.jpg?_nc_cat=100&_nc_ht=scontent.fdkr1-1.fna&oh=30cad0d00a1e3f75b61170e4fbc5f403&oe=5C95BBEA)etape1:
